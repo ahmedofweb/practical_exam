@@ -1,0 +1,215 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6ff;
+  }
+  
+  /* App container */
+  .app-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px; /* height of header + some spacing */
+    margin: 0;
+  }
+  
+  /* Sections */
+ 
+  /* Header */
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 0;
+    text-align: center;
+    color: rgb(0, 136, 255);
+    z-index: 1000;
+  
+    /* Semi-transparent background with blur */
+    background: rgba(251, 251, 251, 0.5); /* 50% opacity */
+    backdrop-filter: blur(4px);        /* blur effect */
+  
+    /* Shadow */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  
+    /* Optional smooth transition for hover effects later */
+    transition: background 0.3s, box-shadow 0.3s;
+  }
+  
+  /* Typing animation */
+  .typing {
+    display: inline-block;
+    font-size: 2rem;
+    white-space: nowrap;
+    border-right: 3px solid white;
+    overflow: hidden;
+    animation: blink 0.75s step-end infinite;
+    min-height: 2.1ch;
+  }
+  
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+  
+  
+  @keyframes blink {
+    50% { border-color: transparent; }
+  }
+  
+  
+  /* Sections */
+  .section {
+    max-width: 900px; /* constrains width */
+    width: 90%;       /* responsive width */
+    margin: 30px 0;   /* vertical spacing */
+    padding: 30px;
+    background-color: white;
+    color: rgb(0, 166, 255);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  }
+  
+  
+  /* Grid for screenshots */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .grid-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+  
+  .grid-item img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Input & Button */
+  .input-field {
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .btn {
+    padding: 8px 16px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #6366f1;
+  }
+  
+  /* List items */
+  ul {
+    margin-top: 15px;
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+
+  /* Slides container */
+.slides-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* space between slides */
+  }
+  
+  /* Single slide */
+  .slide {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  /* Alternate layout */
+  .slide.reverse {
+    flex-direction: row-reverse;
+  }
+  
+  /* Slide image */
+  .slide img {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  /* Slide text */
+  .slide-text {
+    width: 50%;
+    padding: 20px;
+  }
+  
+  .slide-text h3 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+  
+  .slide-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  
+  .project-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background-color: #4f46e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    z-index: 1000;
+    box-shadow: 0 0 10px #4f46e5, 0 0 20px #4f46e5, 0 0 30px #6366f1;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: pulse 2s infinite;
+  }
+  
+  /* Hover effect */
+  .project-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 20px #4f46e5, 0 0 30px #4f46e5, 0 0 40px #6366f1;
+  }
+  
+  /* Pulsing animation */
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 10px #4f46e5, 0 0 20px #4f46e5, 0 0 30px #6366f1;
+      transform: translateY(0) scale(1);
+    }
+    50% {
+      box-shadow: 0 0 20px #4f46e5, 0 0 30px #4f46e5, 0 0 40px #6366f1;
+      transform: translateY(-2px) scale(1.02);
+    }
+    100% {
+      box-shadow: 0 0 10px #4f46e5, 0 0 20px #4f46e5, 0 0 30px #6366f1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  
+  
